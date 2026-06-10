@@ -1,90 +1,90 @@
-# Auto Screenshot Capture Script
+# Script de Capture Automatique de Photos
 
-[🇫🇷 Lire en Français](README.fr.md)
+[English Version](README.FR.md)
 
-A Python script that automatically captures screenshots at customizable intervals using a floating countdown overlay.
+Un script Python qui capture automatiquement les captures d'écran à des intervalles personnalisables avec un affichage de compte à rebours flottant.
 
-## Features
+## Caractéristiques
 
-- **Automatic Screenshot Capture**: Takes screenshots at regular intervals using `Ctrl+Shift+S`
-- **Floating Countdown Display**: Shows a real-time countdown on screen before each screenshot
-- **Customizable Interval**: Adjust capture interval from 1 to 5 seconds during runtime
-- **Keyboard Controls**: Easy hotkey-based control system
-- **Responsive Controls**: F9 press during countdown immediately pauses/resumes
+- **Capture Automatique de Screenshots**: Prend des captures d'écran à intervalles réguliers en utilisant `Ctrl+Shift+S`
+- **Affichage Flottant du Compte à Rebours**: Affiche un compte à rebours en temps réel sur l'écran avant chaque capture
+- **Intervalle Personnalisable**: Ajustez l'intervalle de capture de 1 à 5 secondes pendant l'exécution
+- **Contrôle au Clavier**: Système de contrôle facile basé sur les touches de raccourci
+- **Contrôles Réactifs**: Appuyer sur F9 pendant le compte à rebours met immédiatement en pause/reprend
 
-## Requirements
+## Exigences
 
-- Python 3.6 or higher
-- Windows OS (uses Windows screenshot hotkey)
+- Python 3.6 ou supérieur
+- Système d'exploitation Windows (utilise le raccourci de capture d'écran Windows)
 
 ## Installation
 
-### 1. Install Python
-Download and install Python from [python.org](https://www.python.org/). Make sure to check "Add Python to PATH" during installation.
+### 1. Installer Python
+Téléchargez et installez Python à partir de [python.org](https://www.python.org/). Assurez-vous de cocher "Ajouter Python au PATH" lors de l'installation.
 
-### 2. Install Required Dependencies
+### 2. Installer les Dépendances Requises
 
-Open PowerShell or Command Prompt and run:
+Ouvrez PowerShell ou l'Invite de Commandes et exécutez :
 
 ```powershell
 pip install pyautogui keyboard
 ```
 
-If you encounter permission issues, try:
+Si vous rencontrez des problèmes de permission, essayez :
 
 ```powershell
 pip install --user pyautogui keyboard
 ```
 
-Alternatively, if you're using pip3:
+Sinon, si vous utilisez pip3 :
 
 ```powershell
 pip3 install pyautogui keyboard
 ```
 
-## Usage
+## Utilisation
 
-### Starting the Script
+### Démarrer le Script
 
-Navigate to the script directory and run:
+Naviguez vers le répertoire du script et exécutez :
 
 ```powershell
 python capture.py
 ```
 
-### Keyboard Controls
+### Contrôles au Clavier
 
-| Key | Action |
-|-----|--------|
-| **F9** | Start/Pause screenshot capture |
-| **← (Left Arrow)** | Decrease interval (minimum 1 second) |
-| **→ (Right Arrow)** | Increase interval (maximum 5 seconds) |
-| **Ctrl+C** | Stop script completely |
+| Touche | Action |
+|--------|--------|
+| **F9** | Démarrer/Mettre en pause la capture de screenshots |
+| **← (Flèche Gauche)** | Réduire l'intervalle (minimum 1 seconde) |
+| **→ (Flèche Droite)** | Augmenter l'intervalle (maximum 5 secondes) |
+| **Ctrl+C** | Arrêter complètement le script |
 
-### How It Works
+### Comment Cela Fonctionne
 
-1. Press **F9** to start the automatic capture
-2. A green countdown appears on the screen (starting from current interval)
-3. When countdown reaches 0, "SAVE" is displayed and screenshot is triggered
-4. Press **F9** again to pause, or adjust timing with arrow keys
-5. Press **Ctrl+C** in the terminal to exit
+1. Appuyez sur **F9** pour démarrer la capture automatique
+2. Un compte à rebours vert s'affiche à l'écran (en commençant par l'intervalle actuel)
+3. Lorsque le compte à rebours atteint 0, "SAVE" s'affiche et la capture d'écran est déclenchée
+4. Appuyez à nouveau sur **F9** pour faire une pause, ou ajustez le timing avec les flèches
+5. Appuyez sur **Ctrl+C** dans le terminal pour quitter
 
-## Troubleshooting
+## Dépannage
 
 ### "ModuleNotFoundError: No module named 'pyautogui'"
-- Run: `pip install pyautogui`
+- Exécutez : `pip install pyautogui`
 
 ### "ModuleNotFoundError: No module named 'keyboard'"
-- Run: `pip install keyboard`
+- Exécutez : `pip install keyboard`
 
-### Screenshots not capturing
-- Ensure your screenshot tool is set to `Ctrl+Shift+S`
-- Try manually pressing `Ctrl+Shift+S` to verify your system's shortcut
-- Some applications may intercept the hotkey
+### Les captures d'écran ne se font pas
+- Assurez-vous que votre outil de capture d'écran est défini sur `Ctrl+Shift+S`
+- Essayez d'appuyer manuellement sur `Ctrl+Shift+S` pour vérifier le raccourci de votre système
+- Certaines applications peuvent intercepter le raccourci
 
 ### "No module named 'tkinter'"
-- Install tkinter: `pip install tk` or `python -m pip install tk`
+- Installez tkinter : `pip install tk` ou `python -m pip install tk`
 
-## License
+## Licence
 
-Free to use and modify.
+Libre d'utilisation et de modification.
